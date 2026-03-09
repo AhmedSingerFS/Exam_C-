@@ -1,0 +1,15 @@
+C:\Users\Singer\source\repos\Exam\Exam\bin\Debug\net5.0\Exam.exe
+C:\Users\Singer\source\repos\Exam\Exam\bin\Debug\net5.0\Exam.deps.json
+C:\Users\Singer\source\repos\Exam\Exam\bin\Debug\net5.0\Exam.runtimeconfig.json
+C:\Users\Singer\source\repos\Exam\Exam\bin\Debug\net5.0\Exam.runtimeconfig.dev.json
+C:\Users\Singer\source\repos\Exam\Exam\bin\Debug\net5.0\Exam.dll
+C:\Users\Singer\source\repos\Exam\Exam\bin\Debug\net5.0\Exam.pdb
+C:\Users\Singer\source\repos\Exam\Exam\obj\Debug\net5.0\Exam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Singer\source\repos\Exam\Exam\obj\Debug\net5.0\Exam.AssemblyInfoInputs.cache
+C:\Users\Singer\source\repos\Exam\Exam\obj\Debug\net5.0\Exam.AssemblyInfo.cs
+C:\Users\Singer\source\repos\Exam\Exam\obj\Debug\net5.0\Exam.csproj.CoreCompileInputs.cache
+C:\Users\Singer\source\repos\Exam\Exam\obj\Debug\net5.0\Exam.dll
+C:\Users\Singer\source\repos\Exam\Exam\obj\Debug\net5.0\refint\Exam.dll
+C:\Users\Singer\source\repos\Exam\Exam\obj\Debug\net5.0\Exam.pdb
+C:\Users\Singer\source\repos\Exam\Exam\obj\Debug\net5.0\Exam.genruntimeconfig.cache
+C:\Users\Singer\source\repos\Exam\Exam\obj\Debug\net5.0\ref\Exam.dll
